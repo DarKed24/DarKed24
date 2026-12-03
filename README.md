@@ -26,7 +26,7 @@ CS781 capstone. I pretrained four ~110M-parameter models from scratch with my ow
 A Shazam-style song identifier with spectrogram peak hashing and a Streamlit app.
 `Python` `DSP`
 
-Currently working on: a 7-person team chip for the Jane Street x Tiny Tapeout ASIC competition, and a RISC-V core on FPGA.
+Currently working on: a chip for the Jane Street x Tiny Tapeout ASIC competition, and a RISC-V core on FPGA.
 
 ## Tools
 
